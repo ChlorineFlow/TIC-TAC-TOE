@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+nav{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    justify-content: space-around;
+}
+
+nav ul{
+    list-style-type: none;
+}
+.gamecontainer{
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+.container{
+    display: grid;
+    grid-template-rows: repeat(3,10vw);
+    grid-template-columns: repeat(3,10vw);
+
+}
+.container div{
+    border: 2px solid black;
+    font-size: 8vw;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+.box:hover{
+    background-color: blueviolet;
+}
+.gameinfo{
+    padding:0 34px;
+}
+.br-0{
+    border-right: 0 !important;
+}
+.bl-0{
+    border-left: 0 !important;
+}
+.bt-0{
+    border-top: 0 !important;
+}
+.bb-0{
+    border-bottom: 0 !important;
+}
